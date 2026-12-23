@@ -75,7 +75,7 @@
     "@vitejs/plugin-vue": "^5.1.4",
     "@vue/eslint-config-prettier": "^7.1.0",
     "autoprefixer": "^10.4.20",
-    "eslint": "^8.34.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-vue": "^9.9.0",
     "postcss": "^8.5.26",
     "postcss-cli": "^11.0.0",
