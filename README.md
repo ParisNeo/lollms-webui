@@ -53,6 +53,7 @@ As an all-encompassing tool with access to over 500 AI expert conditioning acros
   - GGUF/GGML local models
   - EXLLama v2 local models (EXT/AWQ/GPTQ)
   - Ollama service
+  - Atlas Cloud service
   - llmman service
   - vllm service
   - Openai service
@@ -152,6 +153,7 @@ remote_lollms: python zoos/bindings_zoo/remote_lollms/__init__.py
 xAI:           python zoos/bindings_zoo/xAI/__init__.py
 gemini:        python zoos/bindings_zoo/gemini/__init__.py
 novita_ai:     python zoos/bindings_zoo/novita_ai/__init__.py
+atlascloud:    python zoos/bindings_zoo/atlascloud/__init__.py
 7. Run the server
 ```bash
 python app.py
