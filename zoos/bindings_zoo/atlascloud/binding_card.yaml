@@ -1,0 +1,6 @@
+name: Atlas Cloud
+author: Atlas Cloud
+version: 1.0
+description: This binding uses the Atlas Cloud OpenAI-compatible api to make you use multiple hosted models (DeepSeek, Kimi, GLM, Qwen and more)
+accepted_models: 
+  - atlascloud
